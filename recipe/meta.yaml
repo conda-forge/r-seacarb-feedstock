@@ -3,7 +3,7 @@
 
 package:
   name: r-seacarb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2ebb73de727f1caa582c3d6f53f69983d15f599be5f9595a30ff43dabb0ff5e4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
